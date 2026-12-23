@@ -3,7 +3,7 @@ const USER = "kevinraphael95";
 
 const PROJETS = [
   // [dépôt, nom, description, site ?, fond, texte, bordure, police, décorations]
-  ["discord_bot_kisuke_urahara", "Kisuke Urahara", "Un bot Discord Bleach", false, "#1f2430", "#fff", "#5865f2", "'Luckiest Guy'", "🤖 💬 🎩 ⚔️"],
+  ["discord_bot_kisuke_urahara", "Kisuke Urahara", "Un bot Discord Bleach", true, "#1f2430", "#fff", "#5865f2", "'Luckiest Guy'", "🤖 💬 🎩 ⚔️"],
   ["atem_discord_bot", "Atem", "Un bot Discord Yu-Gi-Oh!", true, "#2b1b4d", "#ffd76a", "#ffd76a", "'Playfair Display'", "🤖 🃏 👁️ ✨"],
   ["macronouuu", "Macron ou… ?", "Tu préfères Macron ou l'autre dirigeant proposé ?", true, "linear-gradient(105deg,#1d3fae 0 33%,#fff 33% 67%,#d62839 67%)", "#111", "#111", "'Playfair Display'", "👑 🗳️ 🏛️ ⚔️"],
   ["pokedex", "Pokédex+", "Test Pokédex", true, "#c62828", "#fff", "#111", "'Press Start 2P'", "🔴 ⚡ 🔥 💧"],
