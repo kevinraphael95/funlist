@@ -27,7 +27,11 @@ function ajouter([depot, nom, texte, site, fond, couleur, bord, police, decos]) 
     bas.textContent = 'Voir le code sur GitHub';
     li.append(bas);
   }
-  document.getElementById('liste').append(li);
+  // rangement alphabétique : on insère avant le premier nom qui vient après
+  li.dataset.nom = nom;
+  const liste = document.getElementById('liste');
+  const suivant = [...liste.children].find((x) => nom.localeCompare(x.dataset.nom, 'fr', { sensitivity: 'base' }) < 0);
+  liste.insertBefore(li, suivant || null);
 }
 PROJETS.forEach(ajouter);
 
