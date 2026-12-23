@@ -39,7 +39,7 @@ PROJETS.forEach(ajouter);
 fetch(`https://api.github.com/users/${USER}/repos?per_page=100&sort=pushed`)
   .then((r) => (r.ok ? r.json() : []))
   .then((depots) => depots
-    .filter((d) => !d.fork && d.name.toLowerCase() !== `${USER}.github.io` && d.name !== USER
+    .filter((d) => !d.fork && d.name.toLowerCase() !== `${USER}.github.io` && d.name !== USER && d.name !== "funlist"
       && !PROJETS.some(([n]) => n === d.name))
     .forEach((d) => ajouter([d.name, d.name, d.description || 'Description', d.has_pages, '#eef0f4', '#111', '#111', 'Fredoka', '🎲 ✨ 🛠️ 🎈'])))
   .catch(() => {});
