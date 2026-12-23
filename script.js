@@ -41,5 +41,5 @@ fetch(`https://api.github.com/users/${USER}/repos?per_page=100&sort=pushed`)
   .then((depots) => depots
     .filter((d) => !d.fork && d.name.toLowerCase() !== `${USER}.github.io` && d.name !== USER
       && !PROJETS.some(([n]) => n === d.name))
-    .forEach((d) => ajouter([d.name, d.name, d.description || 'Projet', d.has_pages, '#eef0f4', '#111', '#111', 'Fredoka', '🎲 ✨ 🛠️ 🎈'])))
+    .forEach((d) => ajouter([d.name, d.name, d.description || 'Description', d.has_pages, '#eef0f4', '#111', '#111', 'Fredoka', '🎲 ✨ 🛠️ 🎈'])))
   .catch(() => {});
